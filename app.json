@@ -3,6 +3,7 @@
     "name": "project",
     "slug": "project",
     "version": "1.0.0",
+    "scheme": "papertrail",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -24,7 +25,18 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow PaperTrail to access your camera to scan documents."
+        }
+      ],
+      "expo-font"
+    ]
   }
 }
